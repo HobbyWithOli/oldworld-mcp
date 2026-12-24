@@ -5,6 +5,8 @@ answer questions about our shared
 [Warhammer: The Old World campaign map](https://hobbywitholi.github.io/oldworld/):
 whose turn it is, who holds what, where the armies are.
 
+The same answers are available in Discord as slash commands.
+
 It is **read-only**. It cannot move an army, change a score or touch the map.
 
 ## What you can ask
@@ -20,6 +22,21 @@ It is **read-only**. It cannot move an army, change a score or touch the map.
 Try: *"Whose turn is it in the Old World campaign?"*, *"Who is winning?"*,
 *"What borders Tilea, and who owns each?"*
 
+## In Discord
+
+`/turn` · `/standings` · `/army` · `/region` · `/events`
+
+Discord sends each command to the Worker as a signed HTTP request and the Worker
+answers in the same response, so there is no bot process to host. Requests are
+checked against the application's Ed25519 public key; anything unsigned is
+refused. Replies switch mentions off, so a name stored in the campaign can never
+ping the server.
+
+Setup: put the application's ID and public key in `wrangler.jsonc`, save the bot
+token in Cloudflare as a secret named `DISCORD_BOT_TOKEN`, set the application's
+Interactions Endpoint URL to `<worker address>/discord`, then open
+`<worker address>/discord/register` once to publish the commands.
+
 ## How it works
 
 ```
@@ -33,8 +50,8 @@ MCP TypeScript SDK, over Streamable HTTP.
 
 ## Design decisions
 
-**It cannot write.** The only outbound request in the project is a single HTTP
-`GET`. There is no Firebase SDK and no credential. A test fails the build if a
+**It cannot write.** The only request ever made to the campaign database is a
+single HTTP `GET`. There is no Firebase SDK and no database credential. A test fails the build if a
 write call is ever added.
 
 **Sealed orders stay sealed.** In the campaign, orders are hidden until the host

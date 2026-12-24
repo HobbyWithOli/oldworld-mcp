@@ -4,9 +4,11 @@
    Lets an AI assistant answer questions about the shared campaign map:
    whose turn it is, who holds what, where the armies are.
 
-   It cannot change the campaign. The only request this Worker ever
-   makes is one HTTP GET for the campaign record; there is no write,
-   no Firebase SDK and no credential anywhere in this project.
+   It cannot change the campaign. The only request ever made to the
+   campaign database is one HTTP GET for the campaign record; there is
+   no write to it, no Firebase SDK and no database credential anywhere
+   in this project. (discord.js answers the same questions as slash
+   commands in Discord.)
 
    Answers are cached for a few minutes so that heavy use here cannot
    eat into the database's download allowance, which the live map
@@ -18,6 +20,7 @@ import { createMcpHandler } from "agents/mcp/server";
 import { env } from "cloudflare:workers";
 import { z } from "zod";
 import { campaignStatus, standings, generalReport, regionReport, recentEvents } from "./view.js";
+import { handleInteraction, registerCommands } from "./discord.js";
 
 const STORAGE_KEY = "oldworld-campaign-v3";
 const DEFAULT_DB = "https://oldworld-d81c1-default-rtdb.europe-west1.firebasedatabase.app";
@@ -150,6 +153,8 @@ export default {
         { headers: { "content-type": "text/plain; charset=utf-8" } },
       );
     }
+    if (pathname === "/discord") return handleInteraction(request, env, loadCampaign);
+    if (pathname === "/discord/register") return registerCommands(env);
     return handler(request, env, ctx);
   },
 };

@@ -91,11 +91,18 @@ test("an empty campaign does not crash", () => {
   }
 });
 
-test("the project has no way to write", () => {
-  const src = readdirSync(new URL("../src/", import.meta.url))
-    .map((f) => readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8")).join("\n")
-    .replace(/\/\*[\s\S]*?\*\//g, "");
-  assert.ok(!/method:\s*["'](POST|PUT|PATCH|DELETE)/i.test(src));
-  assert.ok(!/firebase-(app|database)|runTransaction|\.set\(|\.update\(|\.remove\(/.test(src));
-  assert.equal((src.match(/\bfetch\(/g) || []).length, 2, "one upstream GET plus the Worker's own fetch handler");
+const source = (f) => readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8").replace(/\/\*[\s\S]*?\*\//g, "");
+
+test("nothing can write to the campaign database", () => {
+  const core = source("index.js") + source("view.js");
+  assert.ok(!/method:\s*["'](POST|PUT|PATCH|DELETE)/i.test(core));
+  assert.ok(!/firebase-(app|database)|runTransaction|\.set\(|\.update\(|\.remove\(/.test(core));
+  assert.equal((core.match(/\bfetch\(/g) || []).length, 2, "one upstream GET plus the Worker's own fetch handler");
+
+  /* discord.js may talk to Discord, and only to Discord. */
+  const d = source("discord.js");
+  const calls = d.match(/\bfetch\(\s*`[^`]*`/g) || [];
+  assert.equal(calls.length, 1);
+  assert.ok(calls[0].includes("https://discord.com/api/"));
+  assert.ok(!/firebase|loadCampaign\s*=|databaseURL/i.test(d));
 });
