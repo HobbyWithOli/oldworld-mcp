@@ -1,0 +1,21 @@
+{
+  "name": "oldworld-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP connector for the Old World campaign map",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "agents": "^0.38.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  },
+  "private": true,
+  "type": "module"
+}

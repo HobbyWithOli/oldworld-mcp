@@ -1,0 +1,13 @@
+{
+  "name": "oldworld-mcp",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-11",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    // Which campaign to read. Neither value is a secret.
+    "FIREBASE_DB_URL": "https://oldworld-d81c1-default-rtdb.europe-west1.firebasedatabase.app",
+    "CAMPAIGN_CODE": "oldworld",
+    // How long an answer is reused before the database is read again.
+    "CACHE_SECONDS": "300"
+  }
+}

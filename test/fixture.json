@@ -1,0 +1,1651 @@
+{
+ "title": "The Old World Campaign",
+ "round": 2,
+ "hostId": "aldric",
+ "generals": [
+  {
+   "id": "aldric",
+   "name": "Aldric",
+   "faction": "Bretonnia",
+   "color": "#2e5f96"
+  },
+  {
+   "id": "berenger",
+   "name": "Berenger",
+   "faction": "High Elves",
+   "color": "#6fb3c9"
+  },
+  {
+   "id": "grukk",
+   "name": "Grukk",
+   "faction": "Orcs & Goblins",
+   "color": "#35643c"
+  },
+  {
+   "id": "sigvald",
+   "name": "Sigvald",
+   "faction": "Chaos (Slaanesh)",
+   "color": "#b0478f"
+  },
+  {
+   "id": "g-mxavs5k5",
+   "name": "Orion",
+   "faction": "Wood Elves",
+   "color": "#b0762f"
+  },
+  {
+   "id": "g-mxavsmj4",
+   "name": "Kharn",
+   "faction": "Chaos (Khorne)",
+   "color": "#9c2b2f"
+  }
+ ],
+ "territories": [
+  {
+   "id": "t-athel-loren",
+   "name": "Athel Loren",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-averland-stirland",
+   "name": "Averland & Stirland",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-bilbali-novareno",
+   "name": "Bilbali & Novareno",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-black-fire-pass",
+   "name": "Black Fire Pass",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-bretonnia-south",
+   "name": "Bretonnia (South)",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-couronne-gisoreux",
+   "name": "Couronne & Gisoreux",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-crooked-moon-territory",
+   "name": "Crooked Moon Territory",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-dragonback-mountains",
+   "name": "Dragonback Mountains",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-estalia",
+   "name": "Estalia",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-lyonesse",
+   "name": "Lyonesse",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-mad-dog-pass",
+   "name": "Mad Dog Pass",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-middenland-talabecland",
+   "name": "Middenland & Talabecland",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-miragliano",
+   "name": "Miragliano",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-peak-pass",
+   "name": "Peak Pass",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-praag",
+   "name": "Praag",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-the-badlands",
+   "name": "The Badlands",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-the-border-princes",
+   "name": "The Border Princes",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-the-goromadny",
+   "name": "The Goromadny",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-tilea",
+   "name": "Tilea",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-troll-country",
+   "name": "Troll Country",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-westerland",
+   "name": "Westerland",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-world-s-edge-mountains-north",
+   "name": "World's Edge Mountains (North)",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-the-sarl-coast",
+   "name": "The Sarl Coast",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-baersonling-moors",
+   "name": "Baersonling Moors",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-the-skaeling-fjords",
+   "name": "The Skaeling Fjords",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-bjornling-reach",
+   "name": "Bjornling Reach",
+   "realm": "",
+   "points": []
+  },
+  {
+   "id": "t-the-graeling-spur",
+   "name": "The Graeling Spur",
+   "realm": "",
+   "points": []
+  }
+ ],
+ "routes": [
+  {
+   "id": "r-000",
+   "a": "t-the-goromadny",
+   "b": "t-troll-country",
+   "kind": "land"
+  },
+  {
+   "id": "r-001",
+   "a": "t-the-goromadny",
+   "b": "t-world-s-edge-mountains-north",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-002",
+   "a": "t-westerland",
+   "b": "t-couronne-gisoreux",
+   "kind": "land"
+  },
+  {
+   "id": "r-003",
+   "a": "t-westerland",
+   "b": "t-middenland-talabecland",
+   "kind": "land"
+  },
+  {
+   "id": "r-004",
+   "a": "t-troll-country",
+   "b": "t-praag",
+   "kind": "land"
+  },
+  {
+   "id": "r-005",
+   "a": "t-troll-country",
+   "b": "t-world-s-edge-mountains-north",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-006",
+   "a": "t-troll-country",
+   "b": "t-middenland-talabecland",
+   "kind": "land"
+  },
+  {
+   "id": "r-007",
+   "a": "t-praag",
+   "b": "t-world-s-edge-mountains-north",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-008",
+   "a": "t-praag",
+   "b": "t-middenland-talabecland",
+   "kind": "land"
+  },
+  {
+   "id": "r-009",
+   "a": "t-praag",
+   "b": "t-peak-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-010",
+   "a": "t-world-s-edge-mountains-north",
+   "b": "t-peak-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-011",
+   "a": "t-world-s-edge-mountains-north",
+   "b": "t-crooked-moon-territory",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-012",
+   "a": "t-lyonesse",
+   "b": "t-couronne-gisoreux",
+   "kind": "land"
+  },
+  {
+   "id": "r-013",
+   "a": "t-lyonesse",
+   "b": "t-bilbali-novareno",
+   "kind": "sea"
+  },
+  {
+   "id": "r-014",
+   "a": "t-couronne-gisoreux",
+   "b": "t-middenland-talabecland",
+   "kind": "land"
+  },
+  {
+   "id": "r-015",
+   "a": "t-couronne-gisoreux",
+   "b": "t-bretonnia-south",
+   "kind": "land"
+  },
+  {
+   "id": "r-016",
+   "a": "t-couronne-gisoreux",
+   "b": "t-athel-loren",
+   "kind": "land"
+  },
+  {
+   "id": "r-017",
+   "a": "t-couronne-gisoreux",
+   "b": "t-averland-stirland",
+   "kind": "land"
+  },
+  {
+   "id": "r-018",
+   "a": "t-middenland-talabecland",
+   "b": "t-peak-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-019",
+   "a": "t-middenland-talabecland",
+   "b": "t-averland-stirland",
+   "kind": "land"
+  },
+  {
+   "id": "r-020",
+   "a": "t-peak-pass",
+   "b": "t-crooked-moon-territory",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-021",
+   "a": "t-peak-pass",
+   "b": "t-averland-stirland",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-022",
+   "a": "t-crooked-moon-territory",
+   "b": "t-averland-stirland",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-023",
+   "a": "t-crooked-moon-territory",
+   "b": "t-black-fire-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-024",
+   "a": "t-crooked-moon-territory",
+   "b": "t-mad-dog-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-025",
+   "a": "t-bilbali-novareno",
+   "b": "t-bretonnia-south",
+   "kind": "land"
+  },
+  {
+   "id": "r-026",
+   "a": "t-bilbali-novareno",
+   "b": "t-estalia",
+   "kind": "sea"
+  },
+  {
+   "id": "r-027",
+   "a": "t-bretonnia-south",
+   "b": "t-athel-loren",
+   "kind": "land"
+  },
+  {
+   "id": "r-028",
+   "a": "t-bretonnia-south",
+   "b": "t-estalia",
+   "kind": "land"
+  },
+  {
+   "id": "r-029",
+   "a": "t-bretonnia-south",
+   "b": "t-miragliano",
+   "kind": "land"
+  },
+  {
+   "id": "r-030",
+   "a": "t-bretonnia-south",
+   "b": "t-tilea",
+   "kind": "land"
+  },
+  {
+   "id": "r-031",
+   "a": "t-athel-loren",
+   "b": "t-averland-stirland",
+   "kind": "land"
+  },
+  {
+   "id": "r-032",
+   "a": "t-athel-loren",
+   "b": "t-the-border-princes",
+   "kind": "land"
+  },
+  {
+   "id": "r-033",
+   "a": "t-athel-loren",
+   "b": "t-black-fire-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-034",
+   "a": "t-athel-loren",
+   "b": "t-miragliano",
+   "kind": "land"
+  },
+  {
+   "id": "r-035",
+   "a": "t-athel-loren",
+   "b": "t-tilea",
+   "kind": "land"
+  },
+  {
+   "id": "r-036",
+   "a": "t-averland-stirland",
+   "b": "t-black-fire-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-037",
+   "a": "t-the-border-princes",
+   "b": "t-black-fire-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-038",
+   "a": "t-the-border-princes",
+   "b": "t-mad-dog-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-039",
+   "a": "t-the-border-princes",
+   "b": "t-tilea",
+   "kind": "land"
+  },
+  {
+   "id": "r-040",
+   "a": "t-the-border-princes",
+   "b": "t-dragonback-mountains",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-041",
+   "a": "t-the-border-princes",
+   "b": "t-the-badlands",
+   "kind": "land"
+  },
+  {
+   "id": "r-042",
+   "a": "t-black-fire-pass",
+   "b": "t-mad-dog-pass",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-043",
+   "a": "t-mad-dog-pass",
+   "b": "t-the-badlands",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-044",
+   "a": "t-estalia",
+   "b": "t-miragliano",
+   "kind": "land"
+  },
+  {
+   "id": "r-045",
+   "a": "t-estalia",
+   "b": "t-tilea",
+   "kind": "sea"
+  },
+  {
+   "id": "r-046",
+   "a": "t-miragliano",
+   "b": "t-tilea",
+   "kind": "land"
+  },
+  {
+   "id": "r-047",
+   "a": "t-tilea",
+   "b": "t-dragonback-mountains",
+   "kind": "mountain"
+  },
+  {
+   "id": "r-048",
+   "a": "t-tilea",
+   "b": "t-the-badlands",
+   "kind": "sea"
+  },
+  {
+   "id": "r-049",
+   "a": "t-dragonback-mountains",
+   "b": "t-the-badlands",
+   "kind": "mountain"
+  },
+  {
+   "a": "t-the-sarl-coast",
+   "b": "t-lyonesse",
+   "kind": "sea",
+   "id": "r-050"
+  },
+  {
+   "a": "t-the-sarl-coast",
+   "b": "t-couronne-gisoreux",
+   "kind": "sea",
+   "id": "r-051"
+  },
+  {
+   "a": "t-the-sarl-coast",
+   "b": "t-westerland",
+   "kind": "sea",
+   "id": "r-052"
+  },
+  {
+   "a": "t-baersonling-moors",
+   "b": "t-westerland",
+   "kind": "sea",
+   "id": "r-053"
+  },
+  {
+   "a": "t-the-graeling-spur",
+   "b": "t-the-goromadny",
+   "kind": "mountain",
+   "id": "r-054"
+  },
+  {
+   "a": "t-the-sarl-coast",
+   "b": "t-baersonling-moors",
+   "kind": "land",
+   "id": "r-055"
+  },
+  {
+   "a": "t-baersonling-moors",
+   "b": "t-the-skaeling-fjords",
+   "kind": "land",
+   "id": "r-056"
+  },
+  {
+   "a": "t-baersonling-moors",
+   "b": "t-bjornling-reach",
+   "kind": "land",
+   "id": "r-057"
+  },
+  {
+   "a": "t-baersonling-moors",
+   "b": "t-troll-country",
+   "kind": "land",
+   "id": "r-058"
+  },
+  {
+   "a": "t-the-skaeling-fjords",
+   "b": "t-bjornling-reach",
+   "kind": "land",
+   "id": "r-059"
+  },
+  {
+   "a": "t-bjornling-reach",
+   "b": "t-the-graeling-spur",
+   "kind": "land",
+   "id": "r-060"
+  },
+  {
+   "a": "t-bjornling-reach",
+   "b": "t-troll-country",
+   "kind": "land",
+   "id": "r-061"
+  },
+  {
+   "a": "t-the-graeling-spur",
+   "b": "t-troll-country",
+   "kind": "land",
+   "id": "r-062"
+  }
+ ],
+ "ownership": {
+  "t-lyonesse": "aldric",
+  "t-estalia": "berenger",
+  "t-troll-country": "grukk",
+  "t-couronne-gisoreux": "sigvald",
+  "t-athel-loren": "g-mxavs5k5",
+  "t-the-border-princes": "g-mxavsmj4",
+  "t-baersonling-moors": "grukk"
+ },
+ "armies": {
+  "aldric": "t-lyonesse",
+  "berenger": "t-tilea",
+  "grukk": "t-baersonling-moors",
+  "sigvald": "t-lyonesse",
+  "g-mxavs5k5": "t-tilea",
+  "g-mxavsmj4": "t-athel-loren"
+ },
+ "effects": {
+  "aldric": {
+   "raw": 95,
+   "mod": -4,
+   "n": 91,
+   "title": "Perfect Order",
+   "effect": "You choose whether to deploy first or second.",
+   "region": "t-lyonesse",
+   "kind": "sea",
+   "forced": null,
+   "supply": {
+    "connected": true,
+    "length": 1
+   }
+  },
+  "berenger": {
+   "raw": 55,
+   "mod": -4,
+   "n": 51,
+   "title": "A Broken Cart, Repaired",
+   "effect": "No effect.",
+   "region": "t-tilea",
+   "kind": "sea",
+   "forced": null,
+   "supply": {
+    "connected": true,
+    "length": 1
+   }
+  },
+  "grukk": {
+   "raw": 22,
+   "mod": -4,
+   "n": 18,
+   "title": "The Wrong Valley",
+   "effect": "Deploy one unit of your opponent's choosing after all other units.",
+   "region": "t-baersonling-moors",
+   "kind": "land",
+   "forced": null,
+   "supply": {
+    "connected": true,
+    "length": 1
+   }
+  },
+  "sigvald": {
+   "raw": 18,
+   "mod": -4,
+   "n": 14,
+   "title": "Quarrelling Officers",
+   "effect": "They are not listening to him. No unit may use your General's Leadership in the first battle round.",
+   "region": "t-lyonesse",
+   "kind": "land",
+   "forced": null,
+   "supply": {
+    "connected": true,
+    "length": 1
+   }
+  },
+  "g-mxavsmj4": {
+   "raw": 67,
+   "mod": -9,
+   "n": 58,
+   "title": "Plunder on the Way",
+   "effect": "You gain a re-roll for one break test. So does your opponent.",
+   "region": "t-athel-loren",
+   "kind": "mountain",
+   "forced": null,
+   "supply": {
+    "connected": true,
+    "length": 1
+   }
+  },
+  "g-mxavs5k5": {
+   "raw": 28,
+   "mod": -4,
+   "n": 24,
+   "title": "Restless Beasts",
+   "effect": "Monsters and chariots may not charge in your first turn.",
+   "region": "t-tilea",
+   "kind": "land",
+   "forced": null,
+   "supply": {
+    "connected": true,
+    "length": 1
+   }
+  }
+ },
+ "turn": {
+  "running": true,
+  "index": -1,
+  "orders": {
+   "aldric": {
+    "to": "t-lyonesse"
+   },
+   "berenger": {
+    "to": null
+   },
+   "grukk": {
+    "to": null
+   },
+   "sigvald": {
+    "to": null
+   },
+   "g-mxavs5k5": {
+    "to": "t-tilea"
+   },
+   "g-mxavsmj4": {
+    "to": null
+   }
+  },
+  "reveal": {
+   "moves": [
+    {
+     "generalId": "aldric",
+     "from": "t-the-sarl-coast",
+     "to": "t-lyonesse",
+     "kind": "sea",
+     "forced": null,
+     "roll": {
+      "raw": 95,
+      "mod": -4,
+      "n": 91,
+      "title": "Perfect Order",
+      "effect": "You choose whether to deploy first or second.",
+      "region": "t-lyonesse",
+      "kind": "sea",
+      "forced": null,
+      "supply": {
+       "connected": true,
+       "length": 1
+      }
+     }
+    },
+    {
+     "generalId": "berenger",
+     "held": true,
+     "from": "t-tilea",
+     "idle": 1,
+     "rot": null
+    },
+    {
+     "generalId": "grukk",
+     "held": true,
+     "from": "t-baersonling-moors",
+     "idle": 1,
+     "rot": null
+    },
+    {
+     "generalId": "sigvald",
+     "held": true,
+     "from": "t-lyonesse",
+     "idle": 1,
+     "rot": null
+    },
+    {
+     "generalId": "g-mxavs5k5",
+     "from": "t-athel-loren",
+     "to": "t-tilea",
+     "kind": "land",
+     "forced": null,
+     "roll": {
+      "raw": 28,
+      "mod": -4,
+      "n": 24,
+      "title": "Restless Beasts",
+      "effect": "Monsters and chariots may not charge in your first turn.",
+      "region": "t-tilea",
+      "kind": "land",
+      "forced": null,
+      "supply": {
+       "connected": true,
+       "length": 1
+      }
+     }
+    },
+    {
+     "generalId": "g-mxavsmj4",
+     "from": "t-black-fire-pass",
+     "to": "t-athel-loren",
+     "kind": "mountain",
+     "forced": null,
+     "via": null,
+     "legRoads": [
+      {
+       "id": "r-033",
+       "a": "t-black-fire-pass",
+       "b": "t-athel-loren",
+       "leg": 0
+      }
+     ],
+     "roll": {
+      "raw": 67,
+      "mod": -9,
+      "n": 58,
+      "title": "Plunder on the Way",
+      "effect": "You gain a re-roll for one break test. So does your opponent.",
+      "region": "t-athel-loren",
+      "kind": "mountain",
+      "forced": null,
+      "supply": {
+       "connected": true,
+       "length": 1
+      }
+     }
+    }
+   ],
+   "brokenClaims": [
+    {
+     "generalId": "berenger",
+     "region": "t-tilea",
+     "by": [
+      "g-mxavs5k5"
+     ]
+    },
+    {
+     "generalId": "sigvald",
+     "region": "t-lyonesse",
+     "by": [
+      "aldric"
+     ]
+    }
+   ],
+   "tookGround": [
+    {
+     "generalId": "grukk",
+     "region": "t-baersonling-moors",
+     "from": null
+    }
+   ],
+   "rotted": [],
+   "favourMoves": [
+    {
+     "generalId": "g-mxavs5k5",
+     "from": 1,
+     "to": 2,
+     "lean": 1
+    }
+   ],
+   "calledTourneys": [],
+   "challenges": [],
+   "purse": [
+    {
+     "generalId": "aldric",
+     "ground": 1,
+     "supply": 0,
+     "battles": 0,
+     "total": 1,
+     "round": 2
+    },
+    {
+     "generalId": "berenger",
+     "ground": 1,
+     "supply": 0,
+     "battles": 0,
+     "total": 1,
+     "round": 2
+    },
+    {
+     "generalId": "grukk",
+     "ground": 2,
+     "supply": 0,
+     "battles": 0,
+     "total": 2,
+     "round": 2
+    },
+    {
+     "generalId": "sigvald",
+     "ground": 1,
+     "supply": 0,
+     "battles": 0,
+     "total": 1,
+     "round": 2
+    },
+    {
+     "generalId": "g-mxavs5k5",
+     "ground": 1,
+     "supply": 0,
+     "battles": 0,
+     "total": 1,
+     "round": 2
+    },
+    {
+     "generalId": "g-mxavsmj4",
+     "ground": 1,
+     "supply": 0,
+     "battles": 0,
+     "total": 1,
+     "round": 2
+    }
+   ]
+  },
+  "battles": [
+   {
+    "region": "t-lyonesse",
+    "generals": [
+     "aldric",
+     "sigvald"
+    ],
+    "motive": {
+     "region": "t-lyonesse",
+     "generals": [
+      "aldric",
+      "sigvald"
+     ],
+     "road": false,
+     "pass": false,
+     "owner": "aldric",
+     "capitalOf": "aldric",
+     "cornered": [],
+     "disputed": true,
+     "claimant": "sigvald",
+     "attackers": [
+      "aldric"
+     ],
+     "defenders": [
+      "sigvald"
+     ],
+     "siege": false,
+     "key": "property-damage"
+    }
+   },
+   {
+    "region": "t-tilea",
+    "generals": [
+     "berenger",
+     "g-mxavs5k5"
+    ],
+    "motive": {
+     "region": "t-tilea",
+     "generals": [
+      "berenger",
+      "g-mxavs5k5"
+     ],
+     "road": false,
+     "pass": false,
+     "owner": null,
+     "capitalOf": null,
+     "cornered": [],
+     "disputed": true,
+     "claimant": "berenger",
+     "attackers": [
+      "g-mxavs5k5"
+     ],
+     "defenders": [
+      "berenger"
+     ],
+     "siege": false,
+     "key": "border-dispute"
+    }
+   }
+  ],
+  "claims": {},
+  "tourneys": [],
+  "challenges": []
+ },
+ "log": [
+  {
+   "id": "1797850998833-fix",
+   "at": 1797850998833,
+   "undone": false,
+   "text": "Round 2 amended by the Grand Duke: Kharn marches from Black Fire Pass to Athel Loren instead of claiming the pass. The march was rolled on the rebuilt board \u2014 67, \u22129 for the pass, 58: Plunder on the Way. Black Fire Pass is unclaimed again and his purse for the round is 1."
+  },
+  {
+   "id": "1797800311939-qvm2",
+   "at": 1797800311939,
+   "undone": false,
+   "text": "Round 2 revealed \u2014 2 armies on the march, 2 battles; Grukk takes Baersonling Moors, Kharn takes Black Fire Pass; Berenger's claim on Tilea is contested by Orion, Sigvald's claim on Lyonesse is contested by Aldric",
+   "revert": {
+    "kind": "state",
+    "armies": {
+     "aldric": "t-the-sarl-coast",
+     "berenger": "t-tilea",
+     "grukk": "t-baersonling-moors",
+     "sigvald": "t-lyonesse",
+     "g-mxavs5k5": "t-athel-loren",
+     "g-mxavsmj4": "t-black-fire-pass"
+    },
+    "effects": {
+     "aldric": {
+      "raw": 98,
+      "mod": -4,
+      "n": 94,
+      "title": "Old Rivals Reconciled",
+      "effect": "Re-roll all failed Leadership tests in the first battle round.",
+      "region": "t-the-sarl-coast",
+      "kind": "sea",
+      "forced": null,
+      "supply": {
+       "connected": true,
+       "length": 1
+      }
+     },
+     "berenger": {
+      "raw": 55,
+      "mod": -4,
+      "n": 51,
+      "title": "A Broken Cart, Repaired",
+      "effect": "No effect.",
+      "region": "t-tilea",
+      "kind": "sea",
+      "forced": null,
+      "supply": {
+       "connected": true,
+       "length": 1
+      }
+     },
+     "grukk": {
+      "raw": 22,
+      "mod": -4,
+      "n": 18,
+      "title": "The Wrong Valley",
+      "effect": "Deploy one unit of your opponent's choosing after all other units.",
+      "region": "t-baersonling-moors",
+      "kind": "land",
+      "forced": null,
+      "supply": {
+       "connected": true,
+       "length": 1
+      }
+     },
+     "sigvald": {
+      "raw": 18,
+      "mod": -4,
+      "n": 14,
+      "title": "Quarrelling Officers",
+      "effect": "They are not listening to him. No unit may use your General's Leadership in the first battle round.",
+      "region": "t-lyonesse",
+      "kind": "land",
+      "forced": null,
+      "supply": {
+       "connected": true,
+       "length": 1
+      }
+     },
+     "g-mxavsmj4": {
+      "raw": 67,
+      "mod": -9,
+      "n": 58,
+      "title": "Plunder on the Way",
+      "effect": "You gain a re-roll for one break test. So does your opponent.",
+      "region": "t-black-fire-pass",
+      "kind": "mountain",
+      "forced": null,
+      "supply": {
+       "connected": true,
+       "length": 1
+      }
+     }
+    },
+    "ownership": {
+     "t-lyonesse": "aldric",
+     "t-estalia": "berenger",
+     "t-troll-country": "grukk",
+     "t-couronne-gisoreux": "sigvald",
+     "t-athel-loren": "g-mxavs5k5",
+     "t-the-border-princes": "g-mxavsmj4"
+    },
+    "idle": {
+     "aldric": 0,
+     "berenger": 0,
+     "grukk": 0,
+     "sigvald": 0,
+     "g-mxavs5k5": 1,
+     "g-mxavsmj4": 0
+    },
+    "capitals": {
+     "aldric": "t-lyonesse",
+     "berenger": "t-estalia",
+     "grukk": "t-troll-country",
+     "sigvald": "t-couronne-gisoreux",
+     "g-mxavs5k5": "t-athel-loren",
+     "g-mxavsmj4": "t-the-border-princes"
+    },
+    "favour": {
+     "g-mxavs5k5": 1
+    },
+    "waaagh": {
+     "grukk": {
+      "size": 0,
+      "boss": "Skabnoze da Loud",
+      "unitId": null,
+      "restless": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "1797800295393-nz1g",
+   "at": 1797800295393,
+   "undone": false,
+   "text": "Kharn has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797800289445-5jn0",
+   "at": 1797800289445,
+   "undone": false,
+   "text": "Orion has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797800217322-g2x1",
+   "at": 1797800217322,
+   "undone": false,
+   "text": "Sigvald has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797800203499-0ncx",
+   "at": 1797800203499,
+   "undone": false,
+   "text": "Grukk has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797800195665-qklb",
+   "at": 1797800195665,
+   "undone": false,
+   "text": "Berenger has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797800183532-fd3b",
+   "at": 1797800183532,
+   "undone": false,
+   "text": "Aldric has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797800171409-iqen",
+   "at": 1797800171409,
+   "undone": false,
+   "text": "Round 2 begins",
+   "revert": null
+  },
+  {
+   "id": "1797800069512-i2u1",
+   "at": 1797800069512,
+   "undone": false,
+   "text": "Round 1 revealed \u2014 5 armies on the march, 0 battles",
+   "revert": {
+    "kind": "state",
+    "armies": {
+     "aldric": "t-lyonesse",
+     "berenger": "t-estalia",
+     "grukk": "t-troll-country",
+     "sigvald": "t-couronne-gisoreux",
+     "g-mxavs5k5": "t-athel-loren",
+     "g-mxavsmj4": "t-the-border-princes"
+    },
+    "effects": {},
+    "ownership": {
+     "t-lyonesse": "aldric",
+     "t-estalia": "berenger",
+     "t-troll-country": "grukk",
+     "t-couronne-gisoreux": "sigvald",
+     "t-athel-loren": "g-mxavs5k5",
+     "t-the-border-princes": "g-mxavsmj4"
+    },
+    "idle": {},
+    "capitals": {
+     "aldric": "t-lyonesse",
+     "berenger": "t-estalia",
+     "grukk": "t-troll-country",
+     "sigvald": "t-couronne-gisoreux",
+     "g-mxavs5k5": "t-athel-loren",
+     "g-mxavsmj4": "t-the-border-princes"
+    },
+    "favour": {},
+    "waaagh": {}
+   }
+  },
+  {
+   "id": "1797800037797-97x7",
+   "at": 1797800037797,
+   "undone": false,
+   "text": "Kharn has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797799965459-4hj1",
+   "at": 1797799965459,
+   "undone": false,
+   "text": "Orion has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797799810881-gedu",
+   "at": 1797799810881,
+   "undone": false,
+   "text": "Sigvald has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797799792232-8z55",
+   "at": 1797799792232,
+   "undone": false,
+   "text": "Grukk has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797799781797-9f01",
+   "at": 1797799781797,
+   "undone": false,
+   "text": "Berenger has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797799691078-slyb",
+   "at": 1797799691078,
+   "undone": false,
+   "text": "Aldric has given their orders",
+   "revert": null
+  },
+  {
+   "id": "1797799637197-o20k",
+   "at": 1797799637197,
+   "undone": false,
+   "text": "Round 1 begins \u2014 orders are being given",
+   "revert": null
+  },
+  {
+   "id": "1797799610432-kqa8",
+   "at": 1797799610432,
+   "undone": false,
+   "text": "Kharn raises their standard over The Border Princes",
+   "revert": null
+  },
+  {
+   "id": "1797799557121-ust8",
+   "at": 1797799557121,
+   "undone": false,
+   "text": "Orion raises their standard over Athel Loren",
+   "revert": null
+  },
+  {
+   "id": "1797799528893-3gta",
+   "at": 1797799528893,
+   "undone": false,
+   "text": "Sigvald raises their standard over Couronne & Gisoreux",
+   "revert": null
+  },
+  {
+   "id": "1797799500690-ul5h",
+   "at": 1797799500690,
+   "undone": false,
+   "text": "Grukk raises their standard over Troll Country",
+   "revert": null
+  },
+  {
+   "id": "1797799486908-44un",
+   "at": 1797799486908,
+   "undone": false,
+   "text": "Berenger raises their standard over Estalia",
+   "revert": null
+  },
+  {
+   "id": "1797799403482-5931",
+   "at": 1797799403482,
+   "undone": false,
+   "text": "Aldric raises their standard over Lyonesse",
+   "revert": null
+  },
+  {
+   "id": "1797795579693-rd8s",
+   "at": 1797795579693,
+   "undone": false,
+   "text": "The generals gather to choose their ground \u2014 the draft begins",
+   "revert": null
+  },
+  {
+   "id": "1797498428789-0742",
+   "at": 1797498428789,
+   "undone": false,
+   "text": "Round 1 begins \u2014 orders are being given",
+   "revert": null
+  },
+  {
+   "id": "1797422671291-jteo",
+   "at": 1797422671291,
+   "undone": false,
+   "kind": "roster",
+   "text": "Aldric musters 3 Grail Knights"
+  },
+  {
+   "id": "1797422660242-d2ci",
+   "at": 1797422660242,
+   "undone": false,
+   "kind": "roster",
+   "text": "Aldric musters 3 Grail Knights"
+  },
+  {
+   "id": "1797422657757-ttha",
+   "at": 1797422657757,
+   "undone": false,
+   "kind": "roster",
+   "text": "Aldric musters 3 Grail Knights"
+  },
+  {
+   "id": "1797422655652-3a3d",
+   "at": 1797422655652,
+   "undone": false,
+   "kind": "roster",
+   "text": "Aldric musters Field Trebuchet"
+  },
+  {
+   "id": "1797422653673-sijj",
+   "at": 1797422653673,
+   "undone": false,
+   "kind": "roster",
+   "text": "Aldric musters 3 Grail Knights"
+  },
+  {
+   "id": "1797422440678-9jwh",
+   "at": 1797422440678,
+   "undone": false,
+   "text": "The campaign was reset \u2014 every province released, every record cleared",
+   "wipe": true,
+   "revert": null
+  }
+ ],
+ "updatedAt": 1797878257488,
+ "released": [],
+ "stats": [],
+ "capitals": {
+  "aldric": "t-lyonesse",
+  "berenger": "t-estalia",
+  "grukk": "t-troll-country",
+  "sigvald": "t-couronne-gisoreux",
+  "g-mxavs5k5": "t-athel-loren",
+  "g-mxavsmj4": "t-the-border-princes"
+ },
+ "idle": {
+  "aldric": 0,
+  "berenger": 1,
+  "grukk": 1,
+  "sigvald": 1,
+  "g-mxavs5k5": 0,
+  "g-mxavsmj4": 0
+ },
+ "muster": 500,
+ "favour": {
+  "g-mxavs5k5": 2
+ },
+ "lastTourney": {},
+ "retinue": {
+  "aldric": [
+   {
+    "id": "kmxq32cys04478",
+    "name": "Calard of the Nine Oaks",
+    "honours": [],
+    "disgraces": [],
+    "unitId": "umxn1pht92ii"
+   },
+   {
+    "id": "kmxq32cys1153",
+    "name": "Girard of Thornmere",
+    "honours": [],
+    "disgraces": []
+   },
+   {
+    "id": "kmxq32cys28256",
+    "name": "Foucaud of Ash Ford",
+    "honours": [],
+    "disgraces": []
+   }
+  ]
+ },
+ "waaagh": {
+  "grukk": {
+   "size": 0,
+   "boss": "Skabnoze da Loud",
+   "unitId": null,
+   "restless": 2
+  }
+ },
+ "live": {},
+ "rosters": {
+  "aldric": {
+   "units": [
+    {
+     "id": "umxn1pht92ii",
+     "name": "Paladin",
+     "cat": "character",
+     "per": 60,
+     "n": 1
+    },
+    {
+     "id": "umxn3k0p8h90",
+     "name": "Men-at-Arms",
+     "cat": "core",
+     "per": 4,
+     "n": 10
+    },
+    {
+     "id": "umxn3nq95r9c",
+     "name": "Mounted Knights of the Realm",
+     "cat": "core",
+     "per": 24,
+     "n": 6
+    },
+    {
+     "id": "umxn3odd6n1n",
+     "name": "Mounted Knights of the Realm",
+     "cat": "core",
+     "per": 24,
+     "n": 6
+    },
+    {
+     "id": "umxnd6fyztw8",
+     "name": "Damsel",
+     "cat": "character",
+     "per": 60,
+     "n": 1
+    }
+   ],
+   "notes": "",
+   "updatedAt": 1797805446156
+  },
+  "grukk": {
+   "units": [
+    {
+     "id": "j-bigboss",
+     "name": "Black Orc Bigboss",
+     "cat": "character",
+     "per": 75,
+     "n": 1
+    },
+    {
+     "id": "j-oddgit",
+     "name": "Night Goblin Oddgit",
+     "cat": "character",
+     "per": 55,
+     "n": 1
+    },
+    {
+     "id": "j-blackorc",
+     "name": "Black Orc Mob",
+     "cat": "core",
+     "per": 12,
+     "n": 11
+    },
+    {
+     "id": "j-wolfrider",
+     "name": "Goblin Wolf Rider Mob",
+     "cat": "core",
+     "per": 10,
+     "n": 5
+    },
+    {
+     "id": "j-nightgob",
+     "name": "Night Goblin Mob",
+     "cat": "core",
+     "per": 3,
+     "n": 13
+    },
+    {
+     "id": "j-fanatic",
+     "name": "Fanatics",
+     "cat": "core",
+     "per": 25,
+     "n": 1
+    },
+    {
+     "id": "j-stonetroll",
+     "name": "Stone Troll Mob",
+     "cat": "special",
+     "per": 43,
+     "n": 1
+    }
+   ],
+   "updatedAt": 1797268328698
+  },
+  "sigvald": {
+   "units": [
+    {
+     "id": "r1-exaltedsor",
+     "name": "Exalted Sorcerer",
+     "cat": "character",
+     "per": 90,
+     "n": 1
+    },
+    {
+     "id": "r2-chaoswarri",
+     "name": "Chaos Warriors",
+     "cat": "core",
+     "per": 13,
+     "n": "11"
+    },
+    {
+     "id": "r3-chaosknigh",
+     "name": "Chaos Knights",
+     "cat": "core",
+     "per": 27,
+     "n": 5
+    },
+    {
+     "id": "r4-chaoswarho",
+     "name": "Chaos Warhounds",
+     "cat": "core",
+     "per": 6,
+     "n": 5
+    }
+   ],
+   "notes": "",
+   "updatedAt": 1797878257488
+  },
+  "g-mxavs5k5": {
+   "units": [
+    {
+     "id": "r1-gladecapta",
+     "name": "Glade Captain",
+     "cat": "character",
+     "per": 70,
+     "n": 1
+    },
+    {
+     "id": "r2-eternalgua",
+     "name": "Eternal Guard",
+     "cat": "core",
+     "per": 12,
+     "n": 10
+    },
+    {
+     "id": "r3-gladeguard",
+     "name": "Glade Guard",
+     "cat": "core",
+     "per": 10,
+     "n": 8
+    },
+    {
+     "id": "r4-gladerider",
+     "name": "Glade Riders",
+     "cat": "core",
+     "per": 17,
+     "n": 4
+    },
+    {
+     "id": "r5-sistersoft",
+     "name": "Sisters of the Thorn",
+     "cat": "special",
+     "per": 22,
+     "n": 5
+    }
+   ],
+   "notes": "",
+   "updatedAt": 1797583635495
+  },
+  "berenger": {
+   "units": [
+    {
+     "id": "r1-noble",
+     "name": "Noble",
+     "cat": "character",
+     "per": 70,
+     "n": 1
+    },
+    {
+     "id": "r2-ellyrianre",
+     "name": "Ellyrian Reavers",
+     "cat": "core",
+     "per": 16,
+     "n": 5
+    },
+    {
+     "id": "r3-lothernsea",
+     "name": "Lothern Sea Guard",
+     "cat": "core",
+     "per": 10,
+     "n": 10
+    },
+    {
+     "id": "r4-lothernsky",
+     "name": "Lothern Skycutter",
+     "cat": "special",
+     "per": 90,
+     "n": 1
+    },
+    {
+     "id": "r5-tiranoccha",
+     "name": "Tiranoc Chariots",
+     "cat": "special",
+     "per": 75,
+     "n": 1
+    },
+    {
+     "id": "r6-sistersofa",
+     "name": "Sisters of Avelorn",
+     "cat": "rare",
+     "per": 15,
+     "n": 5
+    }
+   ],
+   "updatedAt": 1797268328699
+  },
+  "g-mxavsmj4": {
+   "units": [
+    {
+     "id": "r1-aspiringch",
+     "name": "Aspiring Champion",
+     "cat": "character",
+     "per": 70,
+     "n": 1
+    },
+    {
+     "id": "r2-chaoswarri",
+     "name": "Chaos Warriors",
+     "cat": "core",
+     "per": 13,
+     "n": 10
+    },
+    {
+     "id": "r3-chaosknigh",
+     "name": "Chaos Knights",
+     "cat": "core",
+     "per": 27,
+     "n": 5
+    },
+    {
+     "id": "r4-chaoswarho",
+     "name": "Chaos Warhounds",
+     "cat": "core",
+     "per": 6,
+     "n": 5
+    }
+   ],
+   "updatedAt": 1797279875315
+  }
+ },
+ "roll": {},
+ "glory": {
+  "sigvald": {
+   "champion": null,
+   "unitId": "r1-exaltedsor",
+   "gifts": [],
+   "husks": [],
+   "pending": 0
+  }
+ },
+ "draft": null,
+ "points": {
+  "aldric": 2,
+  "berenger": 2,
+  "grukk": 3,
+  "sigvald": 2,
+  "g-mxavs5k5": 2,
+  "g-mxavsmj4": 2
+ }
+}
