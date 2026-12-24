@@ -51,8 +51,8 @@ MCP TypeScript SDK, over Streamable HTTP.
 ## Design decisions
 
 **It cannot write.** The only request ever made to the campaign database is a
-single HTTP `GET`. There is no Firebase SDK and no database credential. A test fails the build if a
-write call is ever added.
+single HTTP `GET`. There is no Firebase SDK and no database credential. A test fails if a write call
+is ever added.
 
 **Sealed orders stay sealed.** In the campaign, orders are hidden until the host
 reveals the round, but they sit in the same record as everything else. Every
